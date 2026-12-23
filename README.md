@@ -30,8 +30,6 @@ python-for-data-science/
 | `07-projects-and-case-studies` | Bigger work that joins all topics: one folder per project or case study |
 
 ## Notebook naming
-
-- Start with a number so the files stay in order: `01_variables.ipynb`, `02_loops.ipynb`
 - Use lowercase letters and underscores, with no spaces
 - One topic per notebook
 
@@ -55,13 +53,3 @@ python-for-data-science/
 - Write short Markdown notes at the top of each notebook.
 - Commit often with clear messages, for example `add numpy indexing notebook`.
 - Keep datasets small. For large files, add a link to the source instead.
-
-## Progress
-
-- [ ] Python basics
-- [ ] OOP
-- [ ] NumPy
-- [ ] pandas
-- [ ] matplotlib
-- [ ] seaborn
-- [ ] Projects and case studies
